@@ -1,0 +1,25 @@
+.dịch-vụ{
+    background-color: #f4f4f9 ;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tu1{
+    color: #1e90ff;
+    text-align: center;
+}
+.tu2{
+    text-align: center;
+}
+.tu3{
+    text-decoration: line-through underline;
+}
+.tu4{
+    font-weight: bold;
+}
+.tu5{
+    font-weight: normal
+}
+.tu6{
+    letter-spacing: 2px;
+    font-weight: lighter;
+}
+

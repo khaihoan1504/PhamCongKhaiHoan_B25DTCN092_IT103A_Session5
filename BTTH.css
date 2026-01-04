@@ -1,0 +1,33 @@
+.tong{
+    background-color: #f0f9ff;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.tieude{
+    background-color: #0284c7;
+    color: white;
+    text-align: center;
+}
+
+.h2{
+    color: #0369a1;
+}
+.mau1{
+    color: #5ed1ff;
+}
+.mau2{
+    color: #b91c1c;
+}
+.mau3{
+    color: #1d4ed8;
+}
+
+.dichvu ul {
+    list-style: none;
+    padding-left: 20px;
+    
+}
+.dichvu li::before{
+    content: "🦷";
+    margin-right: 10px;
+}

@@ -1,0 +1,35 @@
+.tong{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tieude{
+    background-color: #f4f4f9;
+
+}
+
+.mau1{
+    color: #2360ff;
+    font-size: 30px;
+   
+}
+.mau2{
+    color: #4078fe;
+    font-size: 14px;
+}
+.CS{
+    color: #3aa8ff;
+    font-size: 25px;
+}
+
+.CS1{
+    color: red;
+}
+.CS2{
+    font-weight: lighter;
+}
+.CS3{
+    text-decoration: underline;
+}
+.CS4{
+    font-weight: bold;
+}

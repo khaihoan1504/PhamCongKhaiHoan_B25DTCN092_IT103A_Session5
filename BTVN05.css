@@ -1,0 +1,26 @@
+.tong{
+    background-color: white;
+    text-align: center;
+    width: 100%;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tieude{
+    color: #1e90ff;
+}
+input[type="email"]{
+    border:2px solid #1e90ff;
+    padding: 1%;
+}
+input[type="text"]{
+    border:2px solid #1e90ff;
+    padding: 1%;
+}
+textarea{
+    border:2px solid #1e90ff;
+    padding: 2%;
+}
+.gui{
+    background-color: #00bfff;
+    color:white;
+}
